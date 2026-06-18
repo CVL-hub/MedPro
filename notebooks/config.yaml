@@ -1,0 +1,29 @@
+common:
+  ckpt_path: ""
+  dataset: "Card-MRI"
+  sam2_variant: "sam2_hiera_s"
+  dino_variant: "dinov2-base"
+  device: "cuda"
+  gpu_id: "7"
+  img_size: [256, 256]
+
+
+Abd-CT:
+    data_root: ""
+    padding: [50]
+    ratio: 5
+    ismatched: False
+
+
+Abd-MRI:
+    data_root: ""
+    padding: [50]
+    ratio: 5
+    ismatched: True
+
+
+Card-MRI:
+    data_root: ""
+    padding: [50]
+    ratio: 5
+    ismatched: True
